@@ -1,0 +1,46 @@
+# Local corpus and reproducible synthetic data. Keep the generator and Python package.
+/data/
+/data_synthetic/data/
+
+# Training, evaluation and scheduler outputs
+/runs/
+/slurm/logs/
+slurm-*.out
+slurm-*.err
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Python, notebooks and test tools
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+*.egg-info/
+/build/
+/dist/
+
+# Local environments and credentials
+.venv/
+venv/
+/env/
+.conda/
+.env
+.env.*
+!.env.example
+
+# Editor and operating system metadata
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

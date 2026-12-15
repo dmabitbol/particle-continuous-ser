@@ -1,0 +1,30 @@
+# Paths are relative to the directory where you launch training.
+root: data_synthetic
+device: cpu
+epochs: 50
+batch_size: 64
+seed: 42
+mode: weighted  # weighted or global, for both loss and checkpoint selection
+
+optimizer:
+  name: Adam
+  lr: 0.0001
+
+model:
+  name: BiLSTM
+  projection_dim: 512
+  hidden_size: 256
+  num_layers: 2
+  dropout: 0.5
+
+normalization: train_zscore
+data:
+  frame_rate: 10
+  feature_dim: 1024
+  window_frames: 600  # null for full conversation parts
+  overlap_frames: 50
+  tail: keep
+  labels: auto
+  lag_frames: 0
+  train_overlap: midpoint
+  timestamp_tolerance: 0.0001
